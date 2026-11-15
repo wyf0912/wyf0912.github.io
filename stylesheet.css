@@ -2,8 +2,10 @@
   box-sizing: border-box
 }
 
+/* Keep the first rendered font stable when a font download is slow. */
 /* latin-ext */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: italic;
   font-weight: 400;
@@ -12,6 +14,7 @@
 }
 /* latin */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: italic;
   font-weight: 400;
@@ -20,6 +23,7 @@
 }
 /* latin-ext */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: italic;
   font-weight: 700;
@@ -28,6 +32,7 @@
 }
 /* latin */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: italic;
   font-weight: 700;
@@ -36,6 +41,7 @@
 }
 /* latin-ext */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: normal;
   font-weight: 400;
@@ -44,6 +50,7 @@
 }
 /* latin */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: normal;
   font-weight: 400;
@@ -52,6 +59,7 @@
 }
 /* latin-ext */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: normal;
   font-weight: 700;
@@ -60,6 +68,7 @@
 }
 /* latin */
 @font-face {
+  font-display: optional;
   font-family: 'Lato';
   font-style: normal;
   font-weight: 700;
